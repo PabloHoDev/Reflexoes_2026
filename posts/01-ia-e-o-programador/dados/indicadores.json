@@ -1,0 +1,58 @@
+{
+  "vagasSoftware": {
+    "pico": {
+      "data": "2022-02-28",
+      "v": 233.85
+    },
+    "novembro2022": {
+      "data": "2022-11-30",
+      "v": 142.51
+    },
+    "piso": {
+      "data": "2025-05-17",
+      "v": 61.11
+    },
+    "ultimo": {
+      "data": "2026-12-11",
+      "v": 82.43
+    },
+    "parteDaQuedaAntesDoChatGPT_pct": 52.9,
+    "parteDaQuedaAntesDoChatGPT_mediaMensal_pct": 49.2,
+    "recuperacaoDesdeOPiso_pct": 34.9,
+    "recuperacao_mediaMensal_pct": 31.6,
+    "contraPrePandemia_pct": -17.6,
+    "todasAsVagas": {
+      "data": "2026-12-11",
+      "v": 107.47
+    }
+  },
+  "vagasDados": {
+    "piso": {
+      "data": "2026-01-06",
+      "v": 58
+    },
+    "ultimo": {
+      "data": "2026-12-04",
+      "v": 62.34
+    },
+    "recuperacaoDesdeOPiso_pct": 7.5,
+    "contraPrePandemia_pct": -37.7
+  },
+  "empregoPorIdade": {
+    "mes": "2026-11-01",
+    "ultimo": {
+      "mes": "2026-11-01",
+      "22-25": "85.28",
+      "26-30": "97.22",
+      "31-34": "109.3",
+      "35-40": "116.6",
+      "41-49": "122.7",
+      "50+": "108.7"
+    },
+    "piso22a25": {
+      "mes": "2025-04-01",
+      "v": 79.13
+    },
+    "parteDaQueda22a25NoPrimeiroAno_pct": 42.9
+  }
+}
