@@ -19,5 +19,5 @@ Você contrataria um júnior hoje? Por quê?
 ## Texto alternativo
 
 ```text
-Carrossel de sete cards brancos no estilo de print de post, com a foto e o nome de Pablo Henrique Oliveira Araújo. Traz três gráficos: vagas de software nos EUA, emprego de desenvolvedores por idade e projeção por profissão até 2035. Conclusão: a profissão não está ficando desnecessária hoje, mas a porta de entrada ficou mais estreita.
+Carrossel de sete cards brancos no estilo de print de post, com a foto e o nome de Pablo Henrique Oliveira Araujo. Traz três gráficos: vagas de software nos EUA, emprego de desenvolvedores por idade e projeção por profissão até 2035. Conclusão: a profissão não está ficando desnecessária hoje, mas a porta de entrada ficou mais estreita.
 ```

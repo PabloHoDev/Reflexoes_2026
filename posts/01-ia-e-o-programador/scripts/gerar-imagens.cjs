@@ -87,7 +87,7 @@ const num = (x) => String(x).replace('.', ',');
     header{display:flex;align-items:center;gap:24px}.av{width:108px;height:108px;border-radius:50%;background:${C.linha} url(${foto}) 54% 18%/250%}header strong{font-size:38px;display:block;line-height:1.2}header span{font-size:30px;color:${C.texto2}}header em{margin-left:auto;font-style:normal;font-size:30px;color:${C.texto2}}
     main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:34px;font-size:50px;line-height:1.3}main h1{font-size:62px;line-height:1.18;letter-spacing:-.015em}main small{font-size:32px;line-height:1.4;color:${C.texto2}}main .g{font-size:40px;line-height:1.35}
     .f{font-size:28px;color:${C.texto2};margin-bottom:26px}.i{display:flex;justify-content:space-between;border-top:2px solid ${C.linha};padding:28px 20px 0}.i svg{width:46px;height:46px;fill:none;stroke:${C.texto2};stroke-width:1.700;stroke-linecap:round;stroke-linejoin:round}`,
-    `<header><div class="av"></div><div><strong>Pablo Henrique Oliveira${typeof k === 'number' ? ' Araújo' : ''}</strong><span>Dados + Fullstack</span></div><em>${typeof k === 'number' ? k + '/7' : k}</em></header><main>${corpo}</main><div class="f">${fonteTxt}</div><div class="i">${Object.values(ic).map((d) => `<svg viewBox="0 0 24 24">${d}</svg>`).join('')}</div>`) });
+    `<header><div class="av"></div><div><strong>Pablo Henrique Oliveira${typeof k === 'number' ? ' Araujo' : ''}</strong><span>Dados + Fullstack</span></div><em>${typeof k === 'number' ? k + '/7' : k}</em></header><main>${corpo}</main><div class="f">${fonteTxt}</div><div class="i">${Object.values(ic).map((d) => `<svg viewBox="0 0 24 24">${d}</svg>`).join('')}</div>`) });
 
   const v = ind.vagasSoftware;
   const pecas = {
