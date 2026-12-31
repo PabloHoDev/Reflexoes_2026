@@ -35,7 +35,7 @@ A sua empresa contratou algum júnior este ano? O que ele faz que a IA não faz?
 ## Primeiro comentário
 
 ```text
-O artigo completo, com os três gráficos: [LINK DO MEDIUM]
+O artigo completo, com os três gráficos: https://medium.com/p/d9cc38baf04a
 
 O post anterior, sobre as vagas: [LINK DO POST 2]
 

@@ -10,7 +10,7 @@ As duas coisas aconteceram ao mesmo tempo, e é essa contradição que me intere
 
 Separei o que aponta para o sim, o que aponta para o não e o que ninguém sabe ainda. A minha resposta está no fim, com o grau de confiança de cada parte e o que me faria mudar de ideia.
 
-Dois avisos antes. Quase todos os dados bons são dos Estados Unidos, e o Brasil tem uma seção própria, com menos informação. E usei IA (o Claude, da Anthropic) para localizar fontes, organizar os dados e fazer os cálculos. A Anthropic vende IA para programar, então tem interesse no assunto. Por isso cada número tem link, e as bases com o código dos cálculos ficam no repositório.
+Um aviso antes: quase todos os dados bons são dos Estados Unidos, e o Brasil tem uma seção própria, com menos informação. Cada número tem link, e as bases com o código dos cálculos ficam [neste repositório](https://github.com/PabloHoDev/Reflexoes_2026).
 
 ## A promessa é mais velha do que parece
 
@@ -78,7 +78,7 @@ Contra: 43% da queda máxima dos devs jovens já tinha ocorrido em novembro de 2
 
 Programador, no sentido estrito. É quem transforma em código o que outra pessoa projetou. Projeção: [queda de 7%](https://www.bls.gov/ooh/computer-and-information-technology/computer-programmers.htm). O texto oficial fala em automação das tarefas repetitivas. É a única da lista com queda relevante. Duas ressalvas: é um grupo pequeno, de 110 mil empregos contra 1,7 milhão de desenvolvedores, e a queda não começou agora. Dois anos atrás, a projeção era até pior, de [9,6%](https://www.bls.gov/opub/mlr/2024/article/industry-and-occupational-employment-projections-overview-and-highlights-2023-33.htm).
 
-Desenvolvedor de software. É quem projeta a solução, e muitas vezes também escreve o código. Projeção: [alta de 10%](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm), contra 3% da média de todas as ocupações. Um detalhe pouco comentado: essa previsão vem encolhendo. Era de [17,9% para 2023 a 2033](https://www.bls.gov/opub/ted/2025/ai-impacts-in-bls-employment-projections.htm) e de [15,8% para 2024 a 2034](https://www.bls.gov/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm).
+Desenvolvedor de software. É quem projeta a solução, e muitas vezes também escreve o código. Projeção: [alta de 10%](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm), contra 3% da média de todas as ocupações. Um detalhe pouco comentado: essa previsão vem encolhendo. Era de [17,9% para 2023 a 2033](https://www.bls.gov/opub/ted/2025/ai-impacts-in-bls-employment-projections.htm) e de [15,8% para 2024 a 2034](https://www.bls.gov/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm).   
 
 Desenvolvedor web. [Alta de 4%](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm), e o governo diz que a IA pode frear esse crescimento.
 
