@@ -19,7 +19,7 @@ A favor: olhando todas as profissões, a queda dos jovens se concentra naquelas 
 
 Contra: boa parte da queda dos devs jovens já tinha acontecido no fim de 2023, quando a IA ainda engatinhava para programar.
 
-Os próprios autores avisam que os dados descrevem, não provam a causa. Eu fico com "provavelmente contribui, e ninguém provou quanto".
+Os próprios autores avisam que os dados descrevem, não provam a causa. E que a diferença entre jovens mais e menos expostos à IA aparece maior nessa amostra do que nas pesquisas nacionais. Eu fico com "provavelmente contribui, e ninguém provou quanto".
 
 No Brasil, o sinal é parecido, embora mais fraco. Na Gupy, as vagas de entrada em TI e dados recuaram cerca de 11% entre janeiro e agosto de 2026. Mas a comparação é com 2025, o melhor ano da série para iniciantes, e um ano só não faz tendência.
 

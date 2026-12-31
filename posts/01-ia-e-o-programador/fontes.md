@@ -37,6 +37,7 @@ Abra o link e use `Ctrl+F` com o trecho da terceira coluna. Consulta em 30 e 31 
 | Boa parte da queda até o fim de 2023 | [Stanford, painel](https://digitaleconomy.stanford.edu/project/indicators/canaries/) | Índice 91,0 em nov/2023 e mínimo de 79,1 em abr/2025: 43% da queda máxima | C |
 | Queda onde a IA substitui a tarefa; menos contratação, mais que demissão | [Stanford, agosto de 2026](https://digitaleconomy.stanford.edu/news/canariesaug26/) | `reduced hiring of young workers` | A |
 | Os dados não provam causa | [Stanford, agosto de 2026](https://digitaleconomy.stanford.edu/news/canariesaug26/) | `not causal estimates` | A |
+| A diferença por exposição à IA é maior nessa amostra que nas pesquisas nacionais | [Stanford, agosto de 2026](https://digitaleconomy.stanford.edu/news/canariesaug26/) | `larger in the ADP analysis sample` | A |
 | As quedas antigas têm outras causas | [Stanford, fevereiro de 2026](https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers) | `at least partly` | A |
 | Gupy: vagas de entrada recuaram cerca de 11%; 2025 foi o melhor ano | [IT Forum](https://itforum.com.br/noticias/ia-programadores-juniores-mercado/) | `recuaram cerca de 11%` e `melhor ano da série` | B |
 
@@ -52,6 +53,9 @@ Abra o link e use `Ctrl+F` com o trecho da terceira coluna. Consulta em 30 e 31 
 | Administrador de banco: 0%. Arquiteto: +9% | [BLS](https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm) | Linhas `15-1242` e `15-1243` | A |
 | Desenvolvedor web: +4% | [BLS](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) | Linha `15-1254` | A |
 | Cientista de dados: +35% | [BLS](https://www.bls.gov/ooh/math/data-scientists.htm) | `grow 35 percent` | A |
+| A projeção para programador já foi de −9,6% | [BLS, projeção 2023 a 2033](https://www.bls.gov/opub/mlr/2024/article/industry-and-occupational-employment-projections-overview-and-highlights-2023-33.htm) | `decline by 9.6 percent` | A |
+| 110 mil programadores contra 1,7 milhão de devs | [BLS](https://www.bls.gov/ooh/computer-and-information-technology/computer-programmers.htm) | `110,800`; na página de desenvolvedores, `1,717,800` | A |
+| Muita gente entrava pela parte de só digitar o código | Interpretação, sem fonte | O texto avisa que é leitura do autor | - |
 | A projeção para devs já foi de quase 18% | [BLS, projeção 2023 a 2033](https://www.bls.gov/opub/ted/2025/ai-impacts-in-bls-employment-projections.htm) | `17.9` | A |
 
 ## Só no artigo do Medium

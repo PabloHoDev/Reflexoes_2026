@@ -7,7 +7,7 @@ Imagem: `2-vagas.png` (1080×1350).
 ```text
 Cerca de metade da queda nas vagas de software aconteceu antes de o ChatGPT existir.
 
-Este gráfico costuma aparecer como prova de que a IA acabou com o mercado. O índice de vagas do Indeed nos Estados Unidos saiu de 234, em fevereiro de 2022, para 61, em maio de 2025. É um tombo enorme.
+À primeira vista, este gráfico parece a prova de que a IA acabou com o mercado. O índice de vagas do Indeed nos Estados Unidos saiu de 234, em fevereiro de 2022, para 61, em maio de 2025. É um tombo enorme.
 
 Agora repare na linha tracejada. No dia em que o ChatGPT foi lançado, 30 de novembro de 2022, o índice já tinha descido para 143.
 
@@ -15,7 +15,7 @@ O mais provável é que essa primeira metade seja ressaca da pandemia. As empres
 
 E a segunda metade? Aí a IA pode ter peso, mas o gráfico não separa as causas. Quem diz que foi só ela, ou que ela não teve nada a ver, está indo além do dado.
 
-Tem um trecho que quase nunca aparece nos prints: desde o piso, as vagas de software subiram cerca de um terço.
+Tem um trecho que passa despercebido: desde o piso, as vagas de software subiram cerca de um terço.
 
 Isso quer dizer que está tudo bem? Não. Elas continuam 18% abaixo do nível de antes da pandemia, enquanto o conjunto de todas as vagas está 7% acima.
 

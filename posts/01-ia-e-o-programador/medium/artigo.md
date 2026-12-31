@@ -68,7 +68,7 @@ A IA causou isso? Os autores são os primeiros a dizer que [os dados são descri
 
 A favor da hipótese: em todas as profissões, a queda se concentra naquelas em que a IA substitui a tarefa, e quase não aparece onde ela ajuda a pessoa. O padrão continua quando eles descontam o efeito dos juros. E veio de contratar menos jovens, mais do que de demitir.
 
-Contra: 43% da queda máxima dos devs jovens já tinha ocorrido em novembro de 2023, quando a IA mal passava daqueles 2% no teste de código. É difícil pôr tudo na conta de uma ferramenta que ainda engatinhava. Os próprios autores escrevem que as quedas mais antigas devem ter, ao menos em parte, [outras causas](https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers).
+Contra: 43% da queda máxima dos devs jovens já tinha ocorrido em novembro de 2023, quando a IA mal passava daqueles 2% no teste de código. É difícil pôr tudo na conta de uma ferramenta que ainda engatinhava. A diferença entre jovens mais e menos expostos à IA também aparece [maior nessa amostra do que nas pesquisas nacionais](https://digitaleconomy.stanford.edu/news/canariesaug26/). Os próprios autores escrevem que as quedas mais antigas devem ter, ao menos em parte, [outras causas](https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers).
 
 ## Profissão por profissão
 
@@ -76,7 +76,7 @@ Contra: 43% da queda máxima dos devs jovens já tinha ocorrido em novembro de 2
 
 ![Gráfico 3: projeção de emprego por profissão, 2025 a 2035](grafico-3-profissoes.png)
 
-Programador, no sentido estrito. É quem transforma em código o que outra pessoa projetou. Projeção: [queda de 7%](https://www.bls.gov/ooh/computer-and-information-technology/computer-programmers.htm). O texto oficial fala em automação das tarefas repetitivas. É a única da lista com queda relevante.
+Programador, no sentido estrito. É quem transforma em código o que outra pessoa projetou. Projeção: [queda de 7%](https://www.bls.gov/ooh/computer-and-information-technology/computer-programmers.htm). O texto oficial fala em automação das tarefas repetitivas. É a única da lista com queda relevante. Duas ressalvas: é um grupo pequeno, de 110 mil empregos contra 1,7 milhão de desenvolvedores, e a queda não começou agora. Dois anos atrás, a projeção era até pior, de [9,6%](https://www.bls.gov/opub/mlr/2024/article/industry-and-occupational-employment-projections-overview-and-highlights-2023-33.htm).
 
 Desenvolvedor de software. É quem projeta a solução, e muitas vezes também escreve o código. Projeção: [alta de 10%](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm), contra 3% da média de todas as ocupações. Um detalhe pouco comentado: essa previsão vem encolhendo. Era de [17,9% para 2023 a 2033](https://www.bls.gov/opub/ted/2025/ai-impacts-in-bls-employment-projections.htm) e de [15,8% para 2024 a 2034](https://www.bls.gov/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm).
 
@@ -104,13 +104,13 @@ Um estudo do FGV Ibre, com dados do IBGE e de todas as profissões, encontrou al
 
 ## Então, a IA está tornando o programador desnecessário?
 
-Minha resposta: a profissão, não. Uma parte do trabalho, sim. E essa parte era justamente a porta de entrada.
+Minha resposta: a profissão, não. Uma parte do trabalho está perdendo espaço, e desconfio que era por ela que muita gente entrava.
 
 O programador não está ficando desnecessário hoje. Confiança alta. O emprego total não encolheu, as vagas voltaram a subir e a projeção oficial é de crescimento acima da média. Quem afirma que a profissão acabou está falando do futuro como se fosse medição.
 
-Transformar especificação pronta em código está deixando de ser uma profissão. Confiança média para alta. É o que mostram a projeção de queda para o programador no sentido estrito e o volume de código que já sai da IA.
+Transformar especificação pronta em código está perdendo espaço como profissão. Confiança média. Apontam para isso a projeção de queda para o programador no sentido estrito e o volume de código que já sai da IA. Mas essa queda é anterior à IA generativa, então o mais provável é que ela acelere o processo, e não que o tenha criado. Que essa fosse a porta de entrada da área é leitura minha: a estatística não separa programador iniciante de experiente.
 
-Ficou mais difícil entrar. Confiança alta no fato, média na causa. A IA provavelmente contribui, principalmente de 2024 em diante, mas a ressaca da pandemia veio antes e pesa na conta.
+Ficou mais difícil entrar. Confiança média para alta no fato, média na causa. A IA provavelmente contribui, principalmente de 2024 em diante, mas a ressaca da pandemia veio antes e pesa na conta.
 
 Daqui a dez anos? Não sei, e os dados também não. Se a demanda por software continuar crescendo mais rápido que a produtividade, sobra trabalho. Se saturar, como a do tecido, falta. Nenhuma fonte que li consegue dizer quando ou se isso acontece.
 

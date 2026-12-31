@@ -1,6 +1,6 @@
 # A IA está tornando o programador desnecessário?
 
-Estudo com dados públicos sobre o efeito da IA nas profissões de software e dados. Resposta curta: a profissão, hoje, não. Uma parte do trabalho, sim, e era a porta de entrada. O argumento completo está em [medium/artigo.md](medium/artigo.md).
+Estudo com dados públicos sobre o efeito da IA nas profissões de software e dados. Resposta curta: a profissão, hoje, não. Uma parte do trabalho está perdendo espaço, e a entrada na carreira ficou mais difícil. O argumento completo está em [medium/artigo.md](medium/artigo.md).
 
 ## O que tem aqui
 

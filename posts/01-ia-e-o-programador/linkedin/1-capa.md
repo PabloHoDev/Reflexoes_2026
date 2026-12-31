@@ -19,7 +19,7 @@ Como a máquina aprende a fazer o trabalho e o trabalho não some?
 
 Passei por dados de vagas, emprego e projeções para entender. Três gráficos mudaram a forma como eu via o assunto, e vou publicar um de cada vez:
 
-→ O das vagas, que quase todo mundo lê errado.
+→ O das vagas, que engana quem olha rápido.
 → O das idades, que me tirou a tranquilidade.
 → O das profissões, que separa quem encolhe de quem cresce.
 
