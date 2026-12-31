@@ -35,7 +35,7 @@ Antes de ver os dados, me diz: se você tivesse que apostar hoje, a resposta é 
 ```text
 O artigo completo está no Medium: https://medium.com/p/d9cc38baf04a
 
-Usei IA para localizar fontes e fazer os cálculos, e cada número do artigo tem link para você conferir. Se achar um erro, me diga aqui que eu corrijo.
+Cada número do artigo tem link para você conferir. Se achar um erro, me diga aqui que eu corrijo.
 ```
 
 ## Texto alternativo da imagem
