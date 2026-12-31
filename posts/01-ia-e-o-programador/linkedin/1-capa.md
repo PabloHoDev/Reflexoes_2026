@@ -35,8 +35,6 @@ Antes de ver os dados, me diz: se você tivesse que apostar hoje, a resposta é 
 ```text
 O artigo completo está no Medium: [LINK DO MEDIUM]
 
-As bases e o código dos cálculos: https://github.com/PabloHoDev/Reflexoes_2026
-
 Usei IA para localizar fontes e fazer os cálculos, e cada número do artigo tem link para você conferir. Se achar um erro, me diga aqui que eu corrijo.
 ```
 

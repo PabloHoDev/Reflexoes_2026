@@ -10,7 +10,7 @@ As duas coisas aconteceram ao mesmo tempo, e é essa contradição que me intere
 
 Separei o que aponta para o sim, o que aponta para o não e o que ninguém sabe ainda. A minha resposta está no fim, com o grau de confiança de cada parte e o que me faria mudar de ideia.
 
-Dois avisos antes. Quase todos os dados bons são dos Estados Unidos, e o Brasil tem uma seção própria, com menos informação. E usei IA (o Claude, da Anthropic) para localizar fontes, organizar os dados e fazer os cálculos. A Anthropic vende IA para programar, então tem interesse no assunto. Por isso cada número tem link, e as bases com o código dos cálculos ficam no repositório.
+Dois avisos antes. Quase todos os dados bons são dos Estados Unidos, e o Brasil tem uma seção própria, com menos informação. E usei IA (o Claude, da Anthropic) para localizar fontes, organizar os dados e fazer os cálculos. A Anthropic vende IA para programar, então tem interesse no assunto. Por isso cada número tem link, e as bases com o código dos cálculos ficam [neste repositório](https://github.com/PabloHoDev/Reflexoes_2026).
 
 ## A promessa é mais velha do que parece
 
