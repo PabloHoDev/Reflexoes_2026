@@ -24,11 +24,18 @@ const pos = idades.filter((x) => x.mes >= '2022-11-01');
 const jPiso = pos.reduce((a, b) => (Number(b[j]) < Number(a[j]) ? b : a));
 const j23 = Number(idades.find((x) => x.mes === '2023-11-01')[j]);
 
+// O percentual muda conforme o corte: por dia ou pela média do mês. O texto usa "cerca de metade".
+const media = (m) => { const x = sw.filter((q) => q.data.startsWith(m)); return x.reduce((a, q) => a + q.v, 0) / x.length; };
+const meses = [...new Set(sw.map((q) => q.data.slice(0, 7)))].map((m) => ({ data: m, v: media(m) }));
+const mPico = maior(meses), mPiso = menor(meses.filter((q) => q.data > '2022-06'));
+
 export const indicadores = {
   vagasSoftware: {
     pico, novembro2022: gpt, piso, ultimo: fim,
     parteDaQuedaAntesDoChatGPT_pct: r1(((pico.v - gpt.v) / (pico.v - piso.v)) * 100),
+    parteDaQuedaAntesDoChatGPT_mediaMensal_pct: r1(((mPico.v - media('2022-11')) / (mPico.v - mPiso.v)) * 100),
     recuperacaoDesdeOPiso_pct: pct(piso.v, fim.v),
+    recuperacao_mediaMensal_pct: pct(mPiso.v, meses.at(-1).v),
     contraPrePandemia_pct: pct(100, fim.v),
     todasAsVagas: todas.at(-1),
   },

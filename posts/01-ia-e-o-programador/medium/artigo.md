@@ -1,10 +1,10 @@
 # A IA está apagando o programador? Fui procurar a resposta nos dados
 
-![Capa: a palavra "programador" com as últimas letras se apagando](linkedin/capa-artigo.png)
+![Capa: a palavra "programador" com as últimas letras se apagando](capa.png)
 
 Em outubro de 2023, a melhor IA avaliada num teste com problemas reais de código [resolvia 1,96% deles](https://arxiv.org/abs/2310.06770). Em setembro de 2026, numa versão revisada do mesmo teste, a melhor [chegou a 97%](https://www.vals.ai/benchmarks/swe_bench_verified).
 
-Se programar fosse só isso, a profissão já teria acabado. Só que, nos Estados Unidos, o número de desenvolvedores [cresceu em mais de 400 mil](https://sites.bu.edu/tpri/2026/04/07/why-hasnt-ai-killed-the-software-developer-jobs/) entre o lançamento do ChatGPT e fevereiro de 2026.
+Se programar fosse só isso, a profissão já teria acabado. Só que o número de desenvolvedores nos Estados Unidos não caiu. Um estudo da Universidade de Boston calcula [mais de 400 mil a mais](https://sites.bu.edu/tpri/2026/04/07/why-hasnt-ai-killed-the-software-developer-jobs/) entre o lançamento do ChatGPT e fevereiro de 2026.
 
 As duas coisas aconteceram ao mesmo tempo, e é essa contradição que me interessa. A pergunta deste estudo é direta: a IA está, aos poucos, tornando o programador desnecessário?
 
@@ -14,7 +14,7 @@ Dois avisos antes. Quase todos os dados bons são dos Estados Unidos, e o Brasil
 
 ## A promessa é mais velha do que parece
 
-A inteligência artificial ganhou esse nome no [projeto de Dartmouth, em 1956](http://jmc.stanford.edu/articles/dartmouth.html). No ano seguinte a IBM lançou o [Fortran](https://www.ibm.com/history/fortran), que livrou muita gente de escrever em linguagem de máquina. Em 1982, James Martin publicou um livro chamado [Application Development Without Programmers](https://libcat.library.tamu.edu/Record/in00000072627), "desenvolvimento de aplicações sem programadores".
+A inteligência artificial aparece com esse nome na [proposta de Dartmouth](http://jmc.stanford.edu/articles/dartmouth.html), de 1955, para um encontro no verão de 1956. Em 1957 a IBM lançou o [Fortran](https://www.ibm.com/history/fortran), que livrou muita gente de escrever em linguagem de máquina. Em 1982, James Martin publicou um livro chamado [Application Development Without Programmers](https://libcat.library.tamu.edu/Record/in00000072627), "desenvolvimento de aplicações sem programadores".
 
 Quarenta e quatro anos depois, ainda há programadores. Isso não prova que desta vez será igual. Mostra que ferramenta melhor e menos programador são duas coisas diferentes, e que a segunda precisa ser medida.
 
@@ -32,13 +32,15 @@ O sinal mais incômodo vem de dois economistas do Federal Reserve, o banco centr
 
 O mesmo estudo do Fed mostra que esse emprego continua crescendo, só que mais devagar. É por isso que ele convive com os 400 mil desenvolvedores a mais: um mede o total, o outro mede quanto faltou para a tendência antiga. As definições de "quem programa" também não são idênticas.
 
+E os 400 mil pedem cautela. Nas tabelas que o governo americano usa para projetar o emprego, os desenvolvedores eram [1,69 milhão em 2023](https://www.bls.gov/opub/ted/2025/ai-impacts-in-bls-employment-projections.htm) e [1,72 milhão em 2025](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm). É crescimento, mas pequeno. As contagens usam métodos e períodos diferentes, então não dá para subtrair uma da outra. O que dá para afirmar é que nenhuma das duas mostra a profissão encolhendo.
+
 O economista James Bessen, da Universidade de Boston, [explica o mecanismo](https://sites.bu.edu/tpri/files/2026/04/TPRI_Report_SW_developers.pdf). De 2022 a 2025, a produção de software por desenvolvedor cresceu 6% ao ano. Só que a produção total cresceu 9,3%. Quando fazer software fica mais barato, as empresas pedem mais software. Ele faz a ressalva que considero a mais importante do estudo: na indústria têxtil isso funcionou por mais de um século, até a demanda saturar. Aí o emprego caiu.
 
 E as vagas? Aqui está o gráfico que mais circula fora de contexto.
 
-![Gráfico 1: vagas de software nos EUA, 2020 a 2026](imagens/grafico-1-vagas.png)
+![Gráfico 1: vagas de software nos EUA, 2020 a 2026](grafico-1-vagas.png)
 
-O índice do Indeed para vagas de software saiu de 234 em fevereiro de 2022 para 61 em maio de 2025. Quem mostra só isso conclui que a IA acabou com o mercado. Mas o ChatGPT foi lançado em 30 de novembro de 2022, e naquele dia o índice já estava em 143. Pelas minhas contas, 53% da queda aconteceu antes de ele existir.
+O índice do Indeed para vagas de software saiu de 234 em fevereiro de 2022 para 61 em maio de 2025. Quem mostra só isso conclui que a IA acabou com o mercado. Mas o ChatGPT foi lançado em 30 de novembro de 2022, e naquele dia o índice já estava em 143. Pelas minhas contas, cerca de metade da queda aconteceu antes de ele existir: 53% usando o valor de cada dia, 49% usando a média de cada mês.
 
 O mais provável é que essa primeira metade seja ressaca da contratação exagerada da pandemia, num período de alta dos juros. Desde o fundo do poço, as vagas subiram 35% e chegaram a 82 em 11 de dezembro de 2026. Continuam 18% abaixo do nível de antes da pandemia, enquanto o conjunto de todas as vagas está 7% acima. Ou seja: recuperou parte, e ainda está mal.
 
@@ -48,7 +50,7 @@ O primeiro experimento famoso, com o Copilot, encontrou desenvolvedores [55,8% m
 
 Em 2025, o instituto METR testou gente experiente em projetos que ela já conhecia. Resultado: [19% mais lentos com IA](https://arxiv.org/abs/2507.09089), achando que estavam mais rápidos. Muita gente ainda cita esse número como se valesse para hoje. Não vale. Em fevereiro de 2026 o próprio METR [publicou dados novos](https://metr.org/blog/2026-02-24-uplift-update/) que sugerem ganho, mas a margem de erro inclui o zero, e o instituto diz que o resultado não é confiável. Um dos motivos: de 30% a 50% dos participantes deixaram de enviar tarefas que não queriam fazer sem IA.
 
-Do lado da qualidade, a Veracode testou mais de 100 modelos e viu falha de segurança em [cerca de 44% das tarefas](https://thenextweb.com/news/veracode-2026-genai-code-security-56-percent-pass-rate), quase o mesmo que um ano antes. Ela vende segurança, então tem interesse em achar problema. A pesquisa DORA, do Google, com quase 5 mil profissionais, vai na mesma direção: mais IA vem junto com [mais entregas e menos estabilidade](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report).
+Do lado da qualidade, a Veracode testou mais de 100 modelos e viu falha de segurança em [cerca de 44% das tarefas](https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk), quase o mesmo que um ano antes. Ela vende segurança, então tem interesse em achar problema. A pesquisa DORA, do Google, com quase 5 mil profissionais, vai na mesma direção: mais IA vem junto com [mais entregas e menos estabilidade](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report).
 
 Talvez por isso só [6,6% dos desenvolvedores](https://survey.stackoverflow.co/2026/) digam ao Stack Overflow que confiam na IA para muitas tarefas, inclusive decisões importantes. A resposta mais comum, com 48%, foi: confio quando consigo verificar com facilidade. Verificar é trabalho, e alguém precisa saber fazer.
 
@@ -56,11 +58,11 @@ Talvez por isso só [6,6% dos desenvolvedores](https://survey.stackoverflow.co/2
 
 Até aqui, dá para sair tranquilo. Este é o gráfico que me tirou a tranquilidade.
 
-![Gráfico 2: emprego de desenvolvedores nos EUA por faixa etária](imagens/grafico-2-idade.png)
+![Gráfico 2: emprego de desenvolvedores nos EUA por faixa etária](grafico-2-idade.png)
 
-O laboratório de economia digital de Stanford acompanha folhas de pagamento da ADP, a maior processadora de salários dos Estados Unidos. Colocando novembro de 2022 como 100, o emprego de desenvolvedores de 22 a 25 anos está em 85. O de 41 a 49 anos está em 123. [A mesma profissão, no mesmo período](https://digitaleconomy.stanford.edu/project/indicators/canaries/).
+O laboratório de economia digital de Stanford acompanha uma amostra de empresas que usam a folha de pagamento da ADP nos Estados Unidos. Colocando novembro de 2022 como 100, o emprego de desenvolvedores de 22 a 25 anos está em 85. O de 41 a 49 anos está em 123. [A mesma profissão, no mesmo período](https://digitaleconomy.stanford.edu/project/indicators/canaries/).
 
-Você talvez já tenha lido que a queda dos jovens é de 20%. Ela chegou perto de 21% em abril de 2025 e de novo em maio de 2026. Na atualização de 11 de dezembro de 2026, está em 15%. Eu não chamaria de recuperação ainda: em maio de 2025 e em novembro de 2026, quase todas as idades sobem de uma vez, o que tem mais cara de mudança na base do que de contratação. A distância entre os mais novos e os mais velhos é o que se mantém.
+Você talvez já tenha lido que a queda dos jovens é de 20%. Ela chegou perto de 21% em abril de 2025 e de novo em maio de 2026. Na atualização de 11 de dezembro de 2026, está em 15%. Eu não chamaria de recuperação ainda: em maio de 2025 e em novembro de 2026, quase todas as idades sobem de uma vez, o que pode ser efeito da amostra, e não contratação. A distância entre os mais novos e os mais velhos é o que se mantém.
 
 A IA causou isso? Os autores são os primeiros a dizer que [os dados são descritivos, não causais](https://digitaleconomy.stanford.edu/news/canariesaug26/).
 
@@ -72,7 +74,7 @@ Contra: 43% da queda máxima dos devs jovens já tinha ocorrido em novembro de 2
 
 "Programador" virou uma palavra grande demais. O governo americano separa as ocupações e projeta o emprego de cada uma até 2035.
 
-![Gráfico 3: projeção de emprego por profissão, 2025 a 2035](imagens/grafico-3-profissoes.png)
+![Gráfico 3: projeção de emprego por profissão, 2025 a 2035](grafico-3-profissoes.png)
 
 Programador, no sentido estrito. É quem transforma em código o que outra pessoa projetou. Projeção: [queda de 7%](https://www.bls.gov/ooh/computer-and-information-technology/computer-programmers.htm). O texto oficial fala em automação das tarefas repetitivas. É a única da lista com queda relevante.
 
@@ -98,13 +100,13 @@ A Brasscom projetava para 2026 cerca de [33 mil empregos novos com carteira assi
 
 Na entrada da carreira, o tom muda. Na Gupy, as vagas iniciais de TI e dados [recuaram cerca de 11%](https://itforum.com.br/noticias/ia-programadores-juniores-mercado/) entre janeiro e agosto de 2026, contra o mesmo período de 2025. A fatia delas caiu de 34,4% em 2023 para 31,5%, enquanto sênior e liderança subiram de 38% para 41,4%. A ressalva é da própria Gupy: 2025 foi o melhor ano da série para iniciantes, e um ano só não faz tendência. É também uma plataforma só, não o mercado inteiro.
 
-Um estudo do FGV Ibre, com dados do IBGE e de todas as profissões, encontrou algo parecido com Stanford. Jovens de 18 a 29 anos nas ocupações mais expostas à IA têm [quase 5% menos chance de estar empregados](https://olhardigital.com.br/2026/04/19/inteligencia-artificial/ia-ja-reduz-emprego-e-renda-de-jovens-brasileiros-diz-estudo/). O autor pede cautela, porque a janela de dados ainda é curta.
+Um estudo do FGV Ibre, com dados do IBGE e de todas as profissões, encontrou algo parecido com Stanford. Jovens de 18 a 29 anos nas ocupações mais expostas à IA têm [cerca de 5% menos chance de estar empregados](https://olhardigital.com.br/2026/04/19/inteligencia-artificial/ia-ja-reduz-emprego-e-renda-de-jovens-brasileiros-diz-estudo/). O autor pede cautela, porque a janela de dados ainda é curta.
 
 ## Então, a IA está tornando o programador desnecessário?
 
 Minha resposta: a profissão, não. Uma parte do trabalho, sim. E essa parte era justamente a porta de entrada.
 
-O programador não está ficando desnecessário hoje. Confiança alta. O emprego total cresce, as vagas voltaram a subir e a projeção oficial é de crescimento acima da média. Quem afirma que a profissão acabou está falando do futuro como se fosse medição.
+O programador não está ficando desnecessário hoje. Confiança alta. O emprego total não encolheu, as vagas voltaram a subir e a projeção oficial é de crescimento acima da média. Quem afirma que a profissão acabou está falando do futuro como se fosse medição.
 
 Transformar especificação pronta em código está deixando de ser uma profissão. Confiança média para alta. É o que mostram a projeção de queda para o programador no sentido estrito e o volume de código que já sai da IA.
 
@@ -129,6 +131,6 @@ A sua empresa contratou algum júnior este ano? O que ele faz hoje que a IA não
 
 - Vaga anunciada não é emprego, e anúncio de demissão não é demissão.
 - Os testes de 1,96% e 97% não são idênticos: o segundo usa um recorte revisado de 500 problemas. Ele também está [contaminado](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/), porque os modelos podem ter visto parte das respostas no treinamento. O avanço é real; o tamanho exato, não dá para cravar.
-- Os dados de Stanford vêm de empresas que usam a ADP e são dos Estados Unidos. A suspeita de mudança na base nos saltos de maio de 2025 e novembro de 2026 é leitura minha do gráfico, não informação dos autores.
-- Os números da Veracode e do FGV Ibre foram lidos na cobertura da imprensa, não no relatório original.
+- Os dados de Stanford vêm de empresas que usam a ADP e são dos Estados Unidos. A suspeita de efeito da amostra nos saltos de maio de 2025 e novembro de 2026 é leitura minha do gráfico, não informação dos autores.
+- O estudo do FGV Ibre foi lido na cobertura da imprensa, porque o PDF original estava fora do ar na consulta. Os dados da Gupy, da Brasscom e do GitHub também vêm de reportagens.
 - Dados consultados em 30 e 31 de dezembro de 2026. Índices do Indeed e de Stanford são revisados com frequência.

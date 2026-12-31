@@ -1,17 +1,23 @@
 # A IA está tornando o programador desnecessário?
 
-Estudo com dados públicos sobre o efeito da IA nas profissões de software e dados. Resposta curta: a profissão, hoje, não. Uma parte do trabalho, sim, e era a porta de entrada. O argumento completo está em [artigo.md](artigo.md).
+Estudo com dados públicos sobre o efeito da IA nas profissões de software e dados. Resposta curta: a profissão, hoje, não. Uma parte do trabalho, sim, e era a porta de entrada. O argumento completo está em [medium/artigo.md](medium/artigo.md).
 
 ## O que tem aqui
 
 | Arquivo | Para quê |
 |---|---|
-| [artigo.md](artigo.md) | Artigo completo, com fontes, limites e o que mudaria a conclusão |
-| [linkedin/](linkedin/post.md) | Post, primeiro comentário, texto alternativo e duas capas |
+| [medium/](medium/publicacao.md) | Artigo completo, capa, três gráficos e o passo a passo da publicação |
+| [fontes.md](fontes.md) | Cada número, o link e o trecho para conferir |
+| [linkedin/](linkedin/README.md) | Série de 4 posts: a capa e um para cada gráfico |
 | [instagram/](instagram/legenda.md) | Carrossel de 7 cards e legenda |
-| `imagens/` | Os três gráficos do artigo |
 | `dados/` | Bases usadas nos gráficos e indicadores calculados |
 | `scripts/` | Cálculo, geração das imagens e conferência |
+
+## Ordem de publicação
+
+1. Medium: publicar o artigo e copiar o link.
+2. LinkedIn: publicar a série de 4 posts, com o link no primeiro comentário de cada um.
+3. Instagram: trocar o link da bio e publicar o carrossel, junto do último post da série.
 
 ## Método
 

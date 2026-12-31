@@ -9,7 +9,7 @@ A IA está tornando o programador desnecessário? A resposta está no último ca
 
 Passei por dados de emprego, vagas e projeções dos Estados Unidos e do Brasil. Tem número para assustar e número para acalmar, e os dois são verdadeiros.
 
-O estudo completo, com todas as fontes, está no meu LinkedIn (link na bio).
+O estudo completo, com todas as fontes, está no Medium (link na bio).
 
 Você contrataria um júnior hoje? Por quê?
 
