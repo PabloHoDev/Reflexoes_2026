@@ -33,7 +33,7 @@ Você sentiu essa melhora nas vagas em 2026, ou ela não chegou até você?
 ## Primeiro comentário
 
 ```text
-O artigo completo, com os três gráficos: [LINK DO MEDIUM]
+O artigo completo, com os três gráficos: https://medium.com/p/d9cc38baf04a
 
 O primeiro post da série: [LINK DO POST 1]
 

@@ -36,7 +36,7 @@ E no seu, qual é a proporção?
 ## Primeiro comentário
 
 ```text
-O artigo completo, com os gráficos, as fontes e os limites do estudo: [LINK DO MEDIUM]
+O artigo completo, com os gráficos, as fontes e os limites do estudo: https://medium.com/p/d9cc38baf04a
 
 A série: a pergunta [LINK DO POST 1], as vagas [LINK DO POST 2] e as idades [LINK DO POST 3].
 

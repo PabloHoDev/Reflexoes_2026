@@ -1,6 +1,6 @@
 # Medium: publicação do artigo
 
-O texto está em [artigo.md](artigo.md). O Medium não lê Markdown colado: abra a prévia do arquivo (no VS Code, `Ctrl+Shift+V`), copie a página já formatada e cole no editor. As imagens não vêm junto, então envie cada uma no lugar dela.
+O texto está em [artigo.md](artigo.md). O Medium não lê Markdown colado: copie de uma página já formatada, nunca do arquivo `.md`. Depois de colar, procure por `](` no rascunho; se aparecer, o texto veio do código. Confira também o título e as imagens, e envie à mão as que não vierem.
 
 ## Título
 
